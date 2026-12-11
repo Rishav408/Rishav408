@@ -14,8 +14,9 @@
 
 ## 👋 About
 
-I build GenAI applications that are **grounded, measurable, and often fully local**: RAG assistants, multi-agent systems, tool-calling agents, and vision-language pipelines in Python. My first-author research on multilingual hate speech analysis was presented at an IEEE conference (ICETCE-2026).
-I'm a final-year B.Tech student (AI & Data Science) at MIT World Peace University, Pune, **open to fresher roles and internships in AI/GenAI engineering and data.**
+🛠️ &nbsp;I build GenAI applications that are **grounded, measurable, and often fully local**: RAG assistants, multi-agent systems, tool-calling agents, and vision-language pipelines in Python.
+
+🎓 &nbsp;Final-year B.Tech student (AI & Data Science) at MIT World Peace University, Pune, with first-author research on multilingual hate speech analysis presented at an IEEE conference (ICETCE-2026). **Open to fresher roles and internships in AI/GenAI engineering and data.**
 
 ---
 
@@ -23,8 +24,8 @@ I'm a final-year B.Tech student (AI & Data Science) at MIT World Peace Universit
 
 | Project | What it does | Highlights |
 |---|---|---|
-| 🧭 **[Helios Terminal](https://github.com/Rishav408/helios-terminal)** ([Live](https://YOUR-HELIOS-LIVE-LINK)) | Multi-agent decision-intelligence platform that compares build, buy, and outsource AI sourcing paths and diagnoses long-term dependency risk (team project) | **Six-agent, stage-gated LLM pipeline**, cross-stage claim verification grounded in Tavily citations, provider-agnostic LLM client with automatic fallback (DeepSeek, OpenRouter, Gemini, NVIDIA NIM), react-flow dependency graphs, **350+ pytest tests** |
-| ⚖️ **[Jurista](https://github.com/Rishav408/Jurista)** | Indian legal research copilot grounded in statutes, with document analysis | LangChain + Gemini, grounded in **4 legal texts** (BNS, IPC, CrPC, Constitution), dynamic search router, parses **PDF / DOCX / TXT** |
+| 🧭 **[Helios Terminal](https://github.com/Rishav408/helios-terminal)** ([Live](https://helios-terminal.web.app/)) | Multi-agent decision-intelligence platform that compares build, buy, and outsource AI sourcing paths and diagnoses long-term dependency risk (team project) | **Six-agent, stage-gated LLM pipeline**, cross-stage claim verification grounded in Tavily citations, provider-agnostic LLM client with automatic fallback (DeepSeek, OpenRouter, Gemini, NVIDIA NIM), react-flow dependency graphs, **350+ pytest tests** |
+| ⚖️ **[Jurista](https://github.com/Rishav408/Jurista)** ([Live](https://jurista408.web.app/)) | Indian legal research copilot grounded in statutes, with document analysis | LangChain + Gemini, grounded in **4 legal texts** (BNS, IPC, CrPC, Constitution), dynamic search router, parses **PDF / DOCX / TXT** |
 | 🤖 **[VeeraServe AI](https://github.com/Rishav408/VeeraServe)** | Agentic AI waiter for a restaurant: text, voice, and image input; adds to cart, places orders, checks status | LangGraph agent with **12 validated tools**, Chroma RAG, **6 evaluation suites**, **0% hallucinated prices** in measured runs, runs locally on LM Studio |
 | 🗣️ **[Justify-AI](https://github.com/Rishav408/justify-ai)** | Explainable hate-speech analysis with no black-box transformers; the system behind my published paper | **5 languages** (English, Hindi, Marathi, Bhojpuri, Marwari), Naive Bayes + lexical, causal, and demographic-bias scoring, FastAPI dashboard |
 | 🚗 **[AI Dashcam Incident Explainer](https://github.com/Rishav408/Local-AI-Dashcam-Incident-Explainer)** | Fully offline incident detection and explanation from dashcam footage (team project, led) | YOLO11 + SORT + optical flow, MiniCPM-V and Mistral 7B via Ollama, **~80% fewer VLM calls**, face and plate blurring, PDF reports |
@@ -54,7 +55,7 @@ Every claim is checked against its cited sources before it moves to the next age
 
 - 🩺 **[VaniCure](https://github.com/Rishav408/vanicure)**: offline-first respiratory audio screening (PANNs CNN14, YAMNet, CNN-BiLSTM ensemble; FastAPI + React)
 - 📊 **[IndianPulse](https://github.com/Rishav408/india-economic-dashboard)**: interactive India economic dashboard, 11 indicators (Streamlit, Plotly, Pandas)
-- 🏘️ **[Urban Hive](https://github.com/Rishav408/urbanhive-web)**: housing society platform with role-based dashboards (Node.js, MongoDB, JWT)
+- 🏘️ **[Urban Hive](https://github.com/Rishav408/urbanhive-web)** ([Live](https://urbanhive26.web.app/)): housing society platform with role-based dashboards (Node.js, MongoDB, JWT)
 - 🧑‍💼 **[FaceMark](https://github.com/Rishav408/facemark)**: lightweight face-recognition attendance system (OpenCV, LBPH, Flask)
 </details>
 
@@ -68,6 +69,21 @@ Every claim is checked against its cited sources before it moves to the next age
 - IEEE Conference Record **#72526** (IEEE Xplore listing in progress)
 - A real-time framework for English, Hindi, Marathi, Bhojpuri, and Marwari using Naive Bayes and classical NLP, producing interpretable lexical, causal, and demographic risk scores
 - Implementation: [Justify-AI](https://github.com/Rishav408/justify-ai)
+
+---
+
+## 🎬 Beyond AI: Marvel TimeVault
+
+Not everything I build has an LLM in it. **Marvel TimeVault** is a passion project, built for fans who want to track, plan, and explore the entire Marvel universe across the MCU, Fox, and Sony timelines. Every phase, every universe, one cinematic timeline.
+
+[![Visit the Vault](https://img.shields.io/badge/Visit_the_Vault-marvel--timevault--4805.web.app-D4AF37?style=for-the-badge&logo=firebase&logoColor=black)](https://marvel-timevault-4805.web.app/)
+[![Source](https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rishav408/marvel-time-vault)
+
+![Gold Theme](https://img.shields.io/badge/Theme-Luxurious_Gold-D4AF37?style=flat-square)
+![Iron Man Theme](https://img.shields.io/badge/Theme-Futuristic_Iron_Man-B11226?style=flat-square)
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase_Hosting-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
 ---
 
